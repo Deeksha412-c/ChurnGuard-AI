@@ -1,0 +1,4 @@
+Model,True_Negatives,False_Positives,False_Negatives,True_Positives
+Logistic Regression,739,296,81,293
+Random Forest,771,264,80,294
+Decision Tree,758,277,81,293
