@@ -19,6 +19,9 @@ models/*.pkl
 models/*.joblib
 models/*.h5
 
+# Keep the final deployment model
+!models/final_churn_model.joblib
+
 # Processed temporary files
 data/processed/*
 
@@ -28,3 +31,6 @@ Thumbs.db
 
 # IDE
 .vscode/
+
+# Pytest cache
+.pytest_cache/
